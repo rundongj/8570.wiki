@@ -1,6 +1,4 @@
-Getting started
-
----
+# Getting started
 
 ``` bash
 // prepare.sh
@@ -27,8 +25,6 @@ ovs-vswitchd --pidfile --detach
 ovs-vsctl add-br ovs-lan
 ovs-vsctl show
 ``` 
-
----
 
 ``` bash
 // build.sh
